@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Art Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Curated Art Gallery</h1>
+    <p>An exhibition of digital and visual artwork</p>
+  </header>
+
+  <main class="gallery-grid">
+    <div class="art-card">
+      <img src="art1.avif" alt="Sunset Artwork" onclick="openLightbox(this.src)">
+      <div class="art-info">
+        <h3>Sunset</h3>
+        <p>Digital Painting, 2026</p>
+      </div>
+    </div>
+
+    <div class="art-card">
+      <img src="art2.webp" alt="Waterfall Artwork" onclick="openLightbox(this.src)">
+      <div class="art-info">
+        <h3>Waterfall</h3>
+        <p>Acrylic on Canvas, 2025</p>
+      </div>
+    </div>
+
+    <div class="art-card">
+      <img src="art3.webp" alt="Landscape Painting Artwork" onclick="openLightbox(this.src)">
+      <div class="art-info">
+        <h3>Painting</h3>
+        <p>Acrylic on Canvas, 2025</p>
+      </div>
+    </div>
+
+    <div class="art-card">
+      <img src="art4.webp" alt="Space Artwork" onclick="openLightbox(this.src)">
+      <div class="art-info">
+        <h3>Space</h3>
+        <p>Acrylic on Canvas, 2025</p>
+      </div>
+    </div>
+
+    <div class="art-card">
+      <img src="art5.webp" alt="Car Artwork" onclick="openLightbox(this.src)">
+      <div class="art-info">
+        <h3>Car</h3>
+        <p>Acrylic on Canvas, 2025</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+    <img id="lightbox-img" src="" alt="Enlarged Artwork">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
